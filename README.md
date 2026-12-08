@@ -8,7 +8,23 @@
 | B · 独立产品库 | 一个产品或产品族的版本、能力、使用方式和政策 |
 | C · 团队产品组合库 | 团队目标、多条产品线的职责、交接与共享规范 |
 
-## 安装与首次使用
+## 在 Multica 中从 URL 导入
+
+打开「从 URL 导入」，把下面的 skills.sh 地址粘贴到 **Skill URL**，点击「导入」，再将 Skill 绑定给 Agent。
+
+```text
+https://skills.sh/kinpoe-ray/llm-wiki-maintainer/llm-wiki-maintainer
+```
+
+也可以粘贴 GitHub 子目录地址：
+
+```text
+https://github.com/kinpoe-ray/llm-wiki-maintainer/tree/main/skills/llm-wiki-maintainer
+```
+
+如果看到 `SKILL.md not found at the root`，说明导入器查找的是仓库根目录。本仓库的入口位于 `skills/llm-wiki-maintainer/`，复制上面任一完整地址即可。
+
+## 在本地终端安装
 
 ```sh
 npx skills add kinpoe-ray/llm-wiki-maintainer --skill llm-wiki-maintainer
